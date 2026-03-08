@@ -1,0 +1,32 @@
+# Build artifacts and compiled executables
+/build/
+*.exe
+*.o
+*.obj
+*.lib
+*.dll
+*.log
+
+# Dev tooling
+.vscode/
+.vs/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+refactor.py
+
+# Dictionaries (optional rule - assuming word lists are too large)
+# /data/dictionary.txt
+# /data/marathi.txt
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# CMake artifacts
+/build_cmake/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake

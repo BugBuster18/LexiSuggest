@@ -1,0 +1,4 @@
+code.exe
+cmd.exe
+powershell.exe
+windowsterminal.exe
